@@ -1,0 +1,9 @@
+# Temporary downloaded source used while installing helper skills
+ex-skill-main.zip
+ex-skill-check/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

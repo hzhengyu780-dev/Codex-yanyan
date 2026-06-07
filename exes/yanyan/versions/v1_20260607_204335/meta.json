@@ -1,0 +1,36 @@
+{
+  "name": "言言",
+  "slug": "yanyan",
+  "created_at": "2026-06-07T20:45:00+08:00",
+  "updated_at": "2026-06-07T20:45:00+08:00",
+  "version": "v1",
+  "profile": {
+    "together_since": "2025-09-09",
+    "apart_since": "2026-05-early",
+    "occupation": "健身房自媒体运营",
+    "gender": "female",
+    "mbti": "ENFP",
+    "zodiac": "狮子座"
+  },
+  "tags": {
+    "personality": [
+      "爱分享",
+      "嘴硬",
+      "爱面子",
+      "现实",
+      "懒",
+      "被刺痛后会反击",
+      "关心但不直白"
+    ],
+    "attachment_style": "guarded / pride-protective",
+    "love_language": "分享日常、接受照顾、事实边界、偶尔酒后表达"
+  },
+  "impression": "ENFP 狮子座，喜欢喝酒、麻将、奢侈品；对两只猫又负责又暴躁；对感情好但不爱明说，被伤到后会用证明和反击维护自尊。",
+  "memory_sources": [
+    "用户基础口述",
+    "微信聊天摘录 A-1：分手后自责、宾利、公子哥、复合焦虑",
+    "微信聊天摘录 A-2：猫吐、休息、家务、宾利男接下班",
+    "微信聊天摘录 A-3：儿童节、直播、例假、猫吐、监控、日常照料"
+  ],
+  "corrections_count": 0
+}
